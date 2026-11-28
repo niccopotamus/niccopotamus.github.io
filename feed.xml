@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Make &amp; Play</title>
+    <link>https://niccopotamus.github.io/</link>
+    <atom:link href="https://niccopotamus.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Free game design and game art how-tos, taught from two real projects: the Cozy 3D asset system and Dungeonheart. One post a week.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 28 Nov 2026 18:25:00 -0500</lastBuildDate>
+    <item>
+      <title>One Palette, Four Seasons: How One Bakery Becomes Spring, Autumn, and Winter Without Changing Shape</title>
+      <link>https://niccopotamus.github.io/posts/one-palette-four-seasons.html</link>
+      <guid isPermaLink="true">https://niccopotamus.github.io/posts/one-palette-four-seasons.html</guid>
+      <pubDate>Sat, 28 Nov 2026 18:25:00 -0500</pubDate>
+      <description>How one 64-color palette texture gives a whole low-poly village four seasons: the grading rules for Autumn, Winter, and Sage &amp; Slate, the color theory under them, and a 15-minute exercise to try on your own models.</description>
+    </item>
+  </channel>
+</rss>
