@@ -1,0 +1,190 @@
+/* Kitchen Scout Finds - standalone blog styles */
+:root {
+  --orange: #ea580c;
+  --orange-dark: #c2410c;
+  --orange-soft: #fff3e8;
+  --ink: #1f2430;
+  --muted: #5b6472;
+  --line: #e8e2da;
+  --card-bg: #ffffff;
+  --page-bg: #fffaf5;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: var(--page-bg);
+  color: var(--ink);
+  line-height: 1.65;
+  font-size: 17px;
+}
+
+a { color: var(--orange-dark); }
+
+.site-header {
+  background: var(--orange);
+  color: #fff;
+  padding: 28px 20px 24px;
+  text-align: center;
+}
+
+.site-header .brand {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.7rem;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.site-header .tagline {
+  margin: 6px 0 0;
+  font-size: 1rem;
+  color: #ffe8d6;
+}
+
+.wrap {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 20px 18px 48px;
+}
+
+.disclosure {
+  background: var(--orange-soft);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin: 18px 0 24px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.75rem;
+  line-height: 1.25;
+  margin: 10px 0 14px;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin: 30px 0 10px;
+  color: var(--ink);
+}
+
+p { margin: 0 0 16px; }
+
+.hero-img,
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 14px;
+}
+
+.hero-img { margin: 6px 0 22px; }
+
+.price-anchor {
+  display: inline-block;
+  background: var(--orange-soft);
+  color: var(--orange-dark);
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 4px 14px;
+  font-size: 0.95rem;
+  margin-bottom: 18px;
+}
+
+.btn-amazon {
+  display: block;
+  text-align: center;
+  background: var(--orange);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.05rem;
+  padding: 15px 20px;
+  border-radius: 12px;
+  margin: 26px 0 8px;
+}
+
+.btn-amazon:hover,
+.btn-amazon:focus { background: var(--orange-dark); }
+
+.back-link {
+  display: inline-block;
+  margin-top: 22px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.back-link:hover { text-decoration: underline; }
+
+/* Index cards */
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 22px;
+  box-shadow: 0 1px 4px rgba(31, 36, 48, 0.05);
+}
+
+.card .card-body { padding: 16px 18px 20px; }
+
+.card h2 { margin: 0 0 6px; font-size: 1.2rem; }
+
+.card h2 a { color: var(--ink); text-decoration: none; }
+
+.card h2 a:hover { color: var(--orange-dark); }
+
+.card p { margin: 0 0 12px; color: var(--muted); }
+
+.card .read-link { font-weight: 700; text-decoration: none; }
+
+.card .read-link:hover { text-decoration: underline; }
+
+.welcome {
+  background: var(--card-bg);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 20px 20px 8px;
+  margin-bottom: 28px;
+}
+
+.welcome h1 { margin-top: 0; }
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 22px 20px 30px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.site-footer p { margin: 0 0 8px; }
+
+.refs {
+  font-size: 0.93rem;
+  color: var(--muted);
+  padding-left: 20px;
+}
+
+.refs li { margin-bottom: 8px; }
+
+.teaser {
+  background: var(--orange-soft);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin-top: 30px;
+}
+
+.teaser p { margin: 0; }
+
+@media (min-width: 640px) {
+  .site-header .brand { font-size: 2rem; }
+  h1 { font-size: 2rem; }
+  .btn-amazon { max-width: 420px; margin-left: auto; margin-right: auto; }
+}
