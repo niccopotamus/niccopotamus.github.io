@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://niccopotamus.github.io/kitchen-scout/sitemap.xml
