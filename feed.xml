@@ -6,7 +6,14 @@
     <atom:link href="https://niccopotamus.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Free game design and game art how-tos, taught from two real projects: the Cozy 3D asset system and Dungeonheart. One post a week.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 18:25:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:38:58 -0500</lastBuildDate>
+    <item>
+      <title>Base-Center Pivots, Explained: The Invisible Rule That Makes 149 Models Behave Like One Set</title>
+      <link>https://niccopotamus.github.io/posts/base-center-pivots.html</link>
+      <guid isPermaLink="true">https://niccopotamus.github.io/posts/base-center-pivots.html</guid>
+      <pubDate>Mon, 07 Dec 2026 12:38:58 -0500</pubDate>
+      <description>Why base-center pivots make 149 low-poly models behave like one set, where contact-point exceptions belong, and a 20-minute Blender and Godot exercise.</description>
+    </item>
     <item>
       <title>One Palette, Four Seasons: How One Bakery Becomes Spring, Autumn, and Winter Without Changing Shape</title>
       <link>https://niccopotamus.github.io/posts/one-palette-four-seasons.html</link>
