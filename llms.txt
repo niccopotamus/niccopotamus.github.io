@@ -10,3 +10,5 @@
 - [Tucker Town: Cozy Idle Town](https://niccopotamus.github.io/tucker-town.html): free cozy idle town game for iPhone and iPad, fifteen villages, shops earn while you are away.
 - [Cozy Sprite Shop on itch.io](https://niccopotamus.github.io/sprite-shop.html): low poly 3D shop packs, a 48x48 pixel shopkeeper kit, and flat SVG town sprites.
 - [EstimatorsDesk on Etsy](https://niccopotamus.github.io/estimatorsdesk.html): estimating and job costing spreadsheets for small remodelers, plus home and money trackers.
+
+- [Free contractor bid checklist](https://niccopotamus.github.io/free-bid-checklist.html): printable checklist for small remodelers, scope, exclusions, allowances, payment schedule. No email needed.
