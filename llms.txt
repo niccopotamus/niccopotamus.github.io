@@ -1,0 +1,11 @@
+# Make & Play
+
+> Make & Play is a free blog about making game art and design, written from building real asset packs and a cozy town game. Posts teach one technique at a time with worked examples.
+
+## Posts
+- [One Palette, Four Seasons](https://niccopotamus.github.io/posts/one-palette-four-seasons.html)
+- [Base Center Pivots](https://niccopotamus.github.io/posts/base-center-pivots.html)
+
+## Shops
+- [Cozy Sprite Shop on itch.io](https://niccopotamus.github.io/sprite-shop.html): low poly 3D shop packs, a 48x48 pixel shopkeeper kit, and flat SVG town sprites.
+- [EstimatorsDesk on Etsy](https://niccopotamus.github.io/estimatorsdesk.html): estimating and job costing spreadsheets for small remodelers, plus home and money trackers.
