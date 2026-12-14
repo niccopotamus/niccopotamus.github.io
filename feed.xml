@@ -6,7 +6,14 @@
     <atom:link href="https://niccopotamus.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Free game design and game art how-tos, taught from two real projects: the Cozy 3D asset system and Dungeonheart. One post a week.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:38:58 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 10:35:27 -0500</lastBuildDate>
+    <item>
+      <title>Why Your Low-Poly Glass Looks Frosted (and the Two-Layer Fix)</title>
+      <link>https://niccopotamus.github.io/posts/why-your-glass-looks-frosted.html</link>
+      <guid isPermaLink="true">https://niccopotamus.github.io/posts/why-your-glass-looks-frosted.html</guid>
+      <pubDate>Mon, 14 Dec 2026 10:35:27 -0500</pubDate>
+      <description>Why low-poly glass reads frosted: alpha layers stack, contents spend a contrast budget, and the one-layer fix with real numbers.</description>
+    </item>
     <item>
       <title>Base-Center Pivots, Explained: The Invisible Rule That Makes 149 Models Behave Like One Set</title>
       <link>https://niccopotamus.github.io/posts/base-center-pivots.html</link>
