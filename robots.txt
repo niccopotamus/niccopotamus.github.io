@@ -9,3 +9,5 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://niccopotamus.github.io/sitemap.xml
