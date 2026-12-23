@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Price Calculator: Markup vs Margin | EstimatorsDesk</title>
+<meta name="description" content="Free contractor job price calculator: direct cost plus overhead recovery plus net margin equals the price to charge. See markup vs margin side by side.">
+<link rel="canonical" href="https://niccopotamus.github.io/job-price-calculator.html">
+<meta property="og:title" content="Contractor Job Price Calculator | EstimatorsDesk">
+<meta property="og:description" content="Price the whole job: direct cost, overhead recovery and net margin in one number. Free, no sign-up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://niccopotamus.github.io/job-price-calculator.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Contractor Job Price Calculator","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free calculator that prices a contractor job from direct cost, overhead recovery and target net margin, and shows markup versus margin."}
+</script>
+<style>
+:root{--navy:#1b2a38;--cream:#fbf3e6;--gold:#c9a227;--sage:#5f7263;--ink:#1b2a38;--mut:#5c6b78;--card:#ffffff;--line:#e3d9c6}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+header{background:var(--navy);color:var(--cream);padding:28px 20px}header .wrap,main{max-width:880px;margin:0 auto}
+.brand{letter-spacing:.18em;font-size:13px;font-weight:700;color:var(--gold)}h1{font-family:Georgia,serif;font-size:34px;line-height:1.15;margin:10px 0 8px}
+.sub{color:#d5dee8;max-width:640px;margin:0}main{padding:24px 20px 48px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:27px}table{font-size:13px}td,th{padding:7px 2px}.price{font-size:38px}.card{padding:18px 16px}main{padding:18px 14px 40px}}body{overflow-x:hidden}
+label{display:block;font-weight:700;font-size:14px;margin:0 0 6px}.hint{font-size:13px;color:var(--mut);margin:4px 0 0}
+input{width:100%;padding:12px;font-size:18px;border:1.5px solid #b9c2cb;border-radius:9px;background:#fff;color:var(--ink)}
+input:focus{outline:3px solid rgba(201,162,39,.45);border-color:var(--gold)}
+.price{font-family:Georgia,serif;font-size:44px;line-height:1;color:var(--navy)}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:8px 4px;border-bottom:1px solid var(--line);text-align:left}
+td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.warn{display:none;background:#fbe9e7;border:1px solid #e0a49c;border-radius:9px;padding:12px 14px;font-size:14px}
+.cta{background:var(--navy);color:var(--cream)}.cta h2{font-family:Georgia,serif;margin:0 0 8px}
+.btn{display:inline-block;background:var(--gold);color:#1b2a38;font-weight:700;text-decoration:none;padding:12px 18px;border-radius:9px;margin:6px 8px 0 0}
+.btn.ghost{background:transparent;color:var(--cream);border:1.5px solid var(--cream)}
+form.embed{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}form.embed input{flex:1 1 240px}
+form.embed button{background:var(--gold);border:0;color:#1b2a38;font-weight:700;padding:12px 18px;border-radius:9px;cursor:pointer;font-size:16px}
+.small{font-size:13px;color:var(--mut)}.cta .small{color:#b9c6d2}h2{font-family:Georgia,serif}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I price a contractor job with overhead and profit?","acceptedAnswer":{"@type":"Answer","text":"Divide direct job cost by (1 - overhead percent - net margin percent). Example: $32,830 direct cost with 10% overhead recovery and 10% net margin gives a $41,037.50 price, which is 20% gross margin and 25% markup."}},{"@type":"Question","name":"What is the difference between markup and margin?","acceptedAnswer":{"@type":"Answer","text":"Markup is profit divided by cost. Margin is profit divided by price. A 25% markup on a $10,000 job gives a $12,500 price and only 20% margin. A true 25% margin needs a $13,333.33 price."}}]}
+</script>
+</head>
+<body>
+<header><div class="wrap">
+<div class="brand">ESTIMATORSDESK</div>
+<h1>Contractor Job Price Calculator</h1>
+<p class="sub">Adding 25% does not make you 25%. Price the whole job instead: direct cost, overhead recovery and the net margin you actually want to keep, in one number. Free, no sign-up, and nothing you type leaves this page.</p>
+</div></header>
+<main>
+<section class="card" aria-label="Calculator">
+<div class="grid">
+<div>
+<label for="cost">Direct job cost ($)</label>
+<input id="cost" type="number" min="0" step="any" value="32830">
+<p class="hint">Labor with burden, materials, subs and equipment. Not overhead.</p>
+<label for="overhead" style="margin-top:16px">Overhead recovery (% of price)</label>
+<input id="overhead" type="number" min="0" step="any" value="10">
+<p class="hint">Last year overhead divided by last year revenue. Truck, insurance, phone, software, unbilled estimating time.</p>
+<label for="net" style="margin-top:16px">Net margin you want to keep (% of price)</label>
+<input id="net" type="number" min="0" step="any" value="10">
+<p class="hint">What is left after direct cost and overhead. This is the number most bids never name.</p>
+</div>
+<div>
+<div class="small" style="font-weight:700;letter-spacing:.08em">PRICE TO CHARGE</div>
+<div class="price" id="out-price">$41,038</div>
+<table aria-label="Breakdown">
+<tr><td>Direct cost</td><td id="out-cost"></td></tr>
+<tr><td>Overhead recovered</td><td id="out-overhead"></td></tr>
+<tr><td>Net profit kept</td><td id="out-net"></td></tr>
+<tr><td>Gross profit (price minus direct cost)</td><td id="out-gross"></td></tr>
+<tr><td>Gross margin on price</td><td id="out-margin"></td></tr>
+<tr><td>Markup on cost</td><td id="out-markup"></td></tr>
+</table>
+<p class="warn" id="warn" role="alert"></p>
+</div>
+</div>
+</section>
+
+<section class="card" aria-label="Markup trap check">
+<h2>The markup trap, on your numbers</h2>
+<p>If you skip the math above and just add a markup to cost, here is what you really keep. Markup is profit divided by cost. Margin is profit divided by price. Same dollars, smaller percentage, every time.</p>
+<label for="trap">Markup you were going to add (%)</label>
+<input id="trap" type="number" min="0" step="any" value="20" style="max-width:220px">
+<table aria-label="Markup trap result">
+<tr><td>Price with that markup</td><td id="trap-price"></td></tr>
+<tr><td>Margin that price really gives you</td><td id="trap-margin"></td></tr>
+<tr><td>Short of the price above by</td><td id="trap-gap"></td></tr>
+</table>
+</section>
+
+<section class="card" aria-label="Conversion table">
+<h2>Markup to margin, side by side</h2>
+<table aria-label="Markup margin conversion">
+<tr><th>Markup on cost</th><th>Margin it gives</th><th>Margin you want</th><th>Markup you need</th></tr>
+<tbody id="conv"></tbody>
+</table>
+<p class="small">Formulas: price = direct cost / (1 - overhead % - net margin %). Margin = markup / (1 + markup). Markup = margin / (1 - margin). Planning estimate only, before tax. Check your overhead rate against your own books.</p>
+</section>
+
+<section class="card" aria-label="Worked example">
+<h2>A worked example</h2>
+<p>Say a kitchen remodel carries $32,830 in direct cost: labor with burden, materials, subs and equipment. You want 10% of the price to recover overhead and 10% to stay as net profit. The price is $32,830 / (1 - 0.10 - 0.10) = $41,037.50. Gross profit is $8,207.50, which is a 20% gross margin and a 25% markup on cost. Both numbers describe the same dollars.</p>
+<p>The trap: adding 25% markup to a $10,000 job gives $12,500 and a 20% margin, not 25%. A true 25% margin on that job needs $13,333.33. The gap is $833.33 on one job, before overhead even enters the picture.</p>
+</section>
+
+<section class="card cta" aria-label="Next steps">
+<h2>Run every bid through the same math</h2>
+<p>This calculator prices one job. The Estimating Starter spreadsheet does it on every line item, builds the client proposal from the same numbers, and keeps your rates and margin on your side of the page. Excel and Google Sheets, pay once, no subscription.</p>
+<a class="btn" href="https://www.etsy.com/listing/4578500980/construction-estimating-template">Estimating Starter, $19.99</a>
+<a class="btn ghost" href="https://www.etsy.com/listing/4578484769">Growth Job Costing, $79</a>
+<a class="btn ghost" href="https://www.etsy.com/listing/4578504030">Complete System, $149</a>
+<p class="small">Starter prices the job and builds the proposal. Growth adds estimated vs actual job costing. Complete connects estimating, proposals, job costs and invoicing. All three are Excel and Google Sheets, pay once. Prices verified Dec 22, 2026; Etsy may show a sale price.</p>
+<a class="btn ghost" href="https://niccopotamus.github.io/free-bid-checklist.html">Free Contractor Bid Checklist</a>
+<a class="btn ghost" href="https://niccopotamus.github.io/estimatorsdesk.html">About EstimatorsDesk</a>
+<form class="embed" action="https://buttondown.com/api/emails/embed-subscribe/EstimatorsDesk" method="post">
+<input type="email" name="email" placeholder="Email for estimating lessons" aria-label="Email address" required>
+<button type="submit">Join free</button>
+</form>
+<p class="small">Estimating lessons and quote checks three times a week, plain talk. No spam, unsubscribe anytime.</p>
+</section>
+</main>
+
+<script id="calc-logic">
+"use strict";
+function jobPrice(cost, overheadPct, netPct){
+  if(!(cost>0)) return {error:"Enter a direct job cost above $0."};
+  if(overheadPct<0||netPct<0) return {error:"Percentages cannot be negative."};
+  if(overheadPct+netPct>=100) return {error:"Overhead plus net margin must stay under 100% of price. There is no price that leaves 100% for overhead and profit."};
+  var price=cost/(1-(overheadPct+netPct)/100);
+  var gross=price-cost;
+  return {price:price, overhead:price*overheadPct/100, net:price*netPct/100,
+    gross:gross, grossMarginPct:gross/price*100, markupPct:gross/cost*100};
+}
+function markupTrap(cost, markupPct){
+  if(!(cost>0)||markupPct<0) return {error:"Enter a cost above $0 and a markup of 0% or more."};
+  var price=cost*(1+markupPct/100);
+  return {price:price, marginPct:(price-cost)/price*100};
+}
+function marginFromMarkup(m){ return m/(100+m)*100; }
+function markupFromMargin(m){ return m>=100?Infinity:m/(100-m)*100; }
+if(typeof module!=="undefined"&&module.exports){module.exports={jobPrice:jobPrice,markupTrap:markupTrap,marginFromMarkup:marginFromMarkup,markupFromMargin:markupFromMargin};}
+</script>
+<script>
+"use strict";
+var $=function(id){return document.getElementById(id);};
+var money=function(n){return "$"+n.toLocaleString("en-US",{maximumFractionDigits:0});};
+var pct=function(n){return n.toFixed(1)+"%";};
+function render(){
+  var cost=parseFloat($("cost").value), oh=parseFloat($("overhead").value), net=parseFloat($("net").value);
+  var r=jobPrice(cost,oh,net), warn=$("warn");
+  if(r.error){warn.textContent=r.error;warn.style.display="block";$("out-price").textContent="--";return;}
+  warn.style.display="none";
+  $("out-price").textContent=money(r.price);
+  $("out-cost").textContent=money(cost);
+  $("out-overhead").textContent=money(r.overhead)+" ("+pct(oh)+")";
+  $("out-net").textContent=money(r.net)+" ("+pct(net)+")";
+  $("out-gross").textContent=money(r.gross);
+  $("out-margin").textContent=pct(r.grossMarginPct);
+  $("out-markup").textContent=pct(r.markupPct);
+  var t=markupTrap(cost,parseFloat($("trap").value));
+  if(!t.error){
+    $("trap-price").textContent=money(t.price);
+    $("trap-margin").textContent=pct(t.marginPct);
+    $("trap-gap").textContent=money(Math.max(0,r.price-t.price));
+  }
+}
+["cost","overhead","net","trap"].forEach(function(id){$(id).addEventListener("input",render);});
+var rows=[10,15,20,25,30,40,50].map(function(m){
+  return "<tr><td>"+m+"%</td><td>"+pct(marginFromMarkup(m))+"</td><td>"+m+"%</td><td>"+pct(markupFromMargin(m))+"</td></tr>";
+}).join("");
+$("conv").innerHTML=rows;
+render();
+</script>
+</body>
+</html>
